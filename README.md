@@ -8,6 +8,14 @@ application designed to help job seekers organize job
 applications, track interviews, monitor recruitment
 progress, and visualize career analytics.
 
+
+## Live Demo
+
+[Launch CareerTrack](https://careertrack-dusky.vercel.app/)
+
+[View Source Code](https://github.com/gouravkumar17092004-hash/careertrack)
+
+
 ## Features
 
 - Interactive dashboard with dynamic statistics
